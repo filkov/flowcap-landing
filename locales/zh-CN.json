@@ -389,5 +389,7 @@
   "Figma Plugin": "Figma 插件",
   "The <a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Flow Capture plugin</a> is available in Figma Community. Import screenshots grouped by flow, with editable titles, timecodes, and comments below the linked screens. It does not rebuild screens as native Figma UI components. Sending projects requires Flow Capture Pro.": "<a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Flow Capture 插件</a>已在 Figma Community 上架。导入按流程分组的截图，并在对应屏幕下显示可编辑的标题、时间码和评论。它不会将屏幕转换为 Figma 原生 UI 组件。发送项目需要 Flow Capture Pro。",
   "The iPhone app is coming soon to the App Store. The <a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Figma plugin</a> is available now.": "iPhone 应用即将登陆 App Store。<a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Figma 插件</a>现已可用。",
-  "<a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Figma</a>": "<a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Figma</a>"
+  "<a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Figma</a>": "<a href=\"https://www.figma.com/community/plugin/1678440355060422242/flow-capture-import-projects\">Figma</a>",
+  "Developer: aaaps.co ↗": "开发者：aaaps.co ↗",
+  "Developer website — aaaps.co": "开发者网站 — aaaps.co"
 }
