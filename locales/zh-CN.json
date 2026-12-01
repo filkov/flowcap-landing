@@ -325,6 +325,7 @@
   "Copy code": "复制代码",
   "Only approve the app you just started connecting. It can read the exports you send, not your entire library.": "仅批准您刚刚开始连接的应用程序。它可以读取您发送的导出，而不是整个库。",
   "Connection code": "连接代码",
+  "<a id=\"review-link\">Sign in as a reviewer</a>": "<a id=\"review-link\">以审核人员身份登录</a>",
   "Reviewer account": "审稿人帐户",
   "Use the dedicated test account supplied in the directory portal. No iPhone is required for this sign-in.": "使用目录门户中提供的专用测试帐户。此登录不需要 iPhone。",
   "Email": "电子邮件",

@@ -325,6 +325,7 @@
   "Copy code": "Copier le code",
   "Only approve the app you just started connecting. It can read the exports you send, not your entire library.": "Approuvez uniquement l’application à laquelle vous venez de commencer à vous connecter. Il peut lire les exportations que vous envoyez, pas l'intégralité de votre bibliothèque.",
   "Connection code": "Code de connexion",
+  "<a id=\"review-link\">Sign in as a reviewer</a>": "<a id=\"review-link\">Se connecter en tant qu’évaluateur</a>",
   "Reviewer account": "Compte évaluateur",
   "Use the dedicated test account supplied in the directory portal. No iPhone is required for this sign-in.": "Utilisez le compte de test dédié fourni dans le portail annuaire. Aucun iPhone n'est requis pour cette connexion.",
   "Email": "E-mail",

@@ -29,6 +29,8 @@ async function poll(){
 }
 async function start(){
  if(!id||!/^[A-Za-z0-9_-]{16,256}$/.test(id)){fail(translate('Start connecting from Claude to get a code.'));return;}
+ el('review-link').href='?'+new URLSearchParams({authorization_id:id,review:'1'});
+ el('review-entry').hidden=false;
  try{pairing=JSON.parse(sessionStorage.getItem(storageKey));}catch{}
  if(!pairing||Date.parse(pairing.expires_at)<=Date.now()){
   pairing=await call('/pair/start',{authorization_id:id});try{sessionStorage.setItem(storageKey,JSON.stringify(pairing));}catch{}

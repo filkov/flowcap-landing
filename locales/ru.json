@@ -325,6 +325,7 @@
   "Copy code": "Скопировать код",
   "Only approve the app you just started connecting. It can read the exports you send, not your entire library.": "Подтверждайте доступ только для приложения, из которого вы только что начали подключение. Оно сможет читать отправленные экспорты, но не всю библиотеку.",
   "Connection code": "Код подключения",
+  "<a id=\"review-link\">Sign in as a reviewer</a>": "<a id=\"review-link\">Войти как проверяющий</a>",
   "Reviewer account": "Аккаунт проверяющего",
   "Use the dedicated test account supplied in the directory portal. No iPhone is required for this sign-in.": "Используйте отдельный тестовый аккаунт, указанный в портале каталога. Для этого входа iPhone не требуется.",
   "Email": "Электронная почта",

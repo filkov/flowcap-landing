@@ -325,6 +325,7 @@
   "Copy code": "コードをコピーする",
   "Only approve the app you just started connecting. It can read the exports you send, not your entire library.": "接続を開始したばかりのアプリのみを承認します。ライブラリ全体ではなく、送信したエクスポートを読み取ることができます。",
   "Connection code": "接続コード",
+  "<a id=\"review-link\">Sign in as a reviewer</a>": "<a id=\"review-link\">レビュアーとしてサインイン</a>",
   "Reviewer account": "レビュアーアカウント",
   "Use the dedicated test account supplied in the directory portal. No iPhone is required for this sign-in.": "ディレクトリ ポータルで提供される専用のテスト アカウントを使用します。このサインインには iPhone は必要ありません。",
   "Email": "電子メール",
